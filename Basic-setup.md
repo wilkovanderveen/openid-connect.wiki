@@ -5,7 +5,7 @@ To use openid connect with your .net core application, install the following nug
 For .NET 6.0 and later, add the following configuration section to your `program.cs`. Or for .NET core 5 or earlies, add it to your `startup.cs`:
 
 ```csharp
-   builder.AddOpenIdConnect("oauth", configuration =>
+   builder.AddOpenIdConnect("oidc", configuration =>
                 options.ClientSecret = <my clientsecret>
                 options.ClientId = <my clientsecret>;
                 options.MetadataAddress = "https://some.openam.server/openam/oauth2/.well-known/openid-configuration";
@@ -14,7 +14,12 @@ For .NET 6.0 and later, add the following configuration section to your `program
                 options.ResponseType = <my accepted response types>;
                 options.GetClaimsFromUserInfoEndpoint = <true/false>;
                 options.RequireHttpsMetadata = <true/false>; 
-   )
+   );
 ```
+| Option | Data type | Description |
+|--------|-----------|-------------|
+|ClientId|string|The clientid used to identify the client to connect to the oidc authority|
+|ClientSecret|string|The secret which is being used to identify the client to connect to the oidc authority. Should be used in combination with `ClientId`|
+
 
      
