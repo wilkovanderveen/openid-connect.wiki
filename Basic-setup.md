@@ -22,6 +22,7 @@ For .NET 6.0 and later, add the following configuration section to your `program
 |ClientId| client Identifier | string  |The clientid used to identify the client to connect to the oidc authority. This can be empty. |
 |ClientSecret| client secret |string | The secret which is being used to identify the client to connect to the oidc authority. Should be used in combination with `ClientId`|
 |CallbackPath| [Redirection endpoint](https://www.rfc-editor.org/rfc/rfc6749#section-3.1.2) | uri |The endpoint which should be used to redirect the client to after the server completing its interaction with the resource owner |
+| [ResponseType](https://www.rfc-editor.org/rfc/rfc6749#section-3.1.1)| Response Type | string[] | List of supported response types.
 
 
      
