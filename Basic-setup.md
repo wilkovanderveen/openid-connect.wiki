@@ -16,10 +16,11 @@ For .NET 6.0 and later, add the following configuration section to your `program
                 options.RequireHttpsMetadata = <true/false>; 
    );
 ```
-| Option | Data type | Description |
-|--------|-----------|-------------|
-|ClientId|string|The clientid used to identify the client to connect to the oidc authority|
-|ClientSecret|string|The secret which is being used to identify the client to connect to the oidc authority. Should be used in combination with `ClientId`|
+| Option | Offical name | Data type | Description |
+|--------|-----------|--------------|-------------|
+|ClientId| client Identifier | string  |The clientid used to identify the client to connect to the oidc authority. This can be empty. |
+|ClientSecret| client secret |string | The secret which is being used to identify the client to connect to the oidc authority. Should be used in combination with `ClientId`|
+|CallbackPath| Redirection Endpoint | uri |The endpoint which should be used to redirect the client to after the server completing its interaction with the resource owner |
 
 
      
