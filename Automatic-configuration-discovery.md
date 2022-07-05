@@ -5,7 +5,7 @@ To use the automatic configuration discovery feature in an .net core application
             {
                 options.ClientSecret = <my clientsecret>
                 options.ClientId = <my clientsecret>;
-                options.MetadataAddress = https://some.openam.server/openam/oauth2/.well-known/openid-configuration);
+                options.MetadataAddress = "https://some.openam.server/openam/oauth2/.well-known/openid-configuration";
                 options.CallbackPath = <my callback path>;
                 options.Authority = <my authority>;
                 options.ResponseType = <my accepted response types>;
