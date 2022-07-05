@@ -1,1 +1,3 @@
-Welcome to the openid-connect wiki!
+I have been struggling with setting up open-id connect with .net core for some time. It was particullary hard to get all information from one place. So I made this wiki to put all info in a single place, for me as reference an hopefully for others to quickly setup OpenID connect.
+
+My implementation was using OpenAM from ForgeRock as the identity/authorization provider, so I also documented some of the issues I encountered in this wiki.
